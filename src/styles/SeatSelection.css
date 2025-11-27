@@ -1,0 +1,232 @@
+.seat-selection-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.seat-selection-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+  font-size: 2.5rem;
+}
+
+.selection-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.bus-layout {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.bus-front {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: #666;
+}
+
+.seats-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.seat {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  background-color: #f9f9f9;
+}
+
+.seat.available:hover {
+  border-color: #4caf50;
+  background-color: #e8f5e8;
+}
+
+.seat.selected {
+  background-color: #4caf50;
+  color: white;
+  border-color: #4caf50;
+}
+
+.seat.booked {
+  background-color: #f44336;
+  color: white;
+  border-color: #f44336;
+  cursor: not-allowed;
+}
+
+.seat.premium {
+  border-color: #ff9800;
+  background-color: #fff3e0;
+}
+
+.seat.premium.available:hover {
+  border-color: #ff9800;
+  background-color: #ffe0b2;
+}
+
+.seat.premium.selected {
+  background-color: #ff9800;
+  border-color: #ff9800;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legend-item .seat {
+  width: 20px;
+  height: 20px;
+  cursor: default;
+}
+
+.booking-summary {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.booking-summary h3 {
+  margin-bottom: 1rem;
+  color: #333;
+  border-bottom: 2px solid #4caf50;
+  padding-bottom: 0.5rem;
+}
+
+.bus-details h4 {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.bus-details p {
+  margin-bottom: 0.25rem;
+  color: #666;
+}
+
+.selected-seats h4 {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.seat-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.passenger-details h4 {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.passenger-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.passenger-form input,
+.passenger-form select {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.passenger-form input:focus,
+.passenger-form select:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+.add-passenger {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.add-passenger:hover {
+  background-color: #1976d2;
+}
+
+.total-amount {
+  margin: 1rem 0;
+  padding: 1rem 0;
+  border-top: 2px solid #eee;
+  border-bottom: 2px solid #eee;
+}
+
+.total-amount h3 {
+  color: #4caf50;
+  margin: 0;
+  text-align: center;
+}
+
+.proceed-button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.proceed-button:hover {
+  background-color: #45a049;
+}
+
+@media (max-width: 768px) {
+  .selection-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .seats-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .passenger-form {
+    grid-template-columns: 1fr;
+  }
+
+  .legend {
+    gap: 1rem;
+  }
+}

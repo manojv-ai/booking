@@ -1,0 +1,31 @@
+.language-selector {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.language-select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 120px;
+}
+
+.language-select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.language-select:hover {
+  border-color: #007bff;
+}
+
+.language-select option {
+  padding: 4px;
+}

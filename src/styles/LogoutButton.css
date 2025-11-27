@@ -1,0 +1,71 @@
+.logout-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+}
+
+.user-greeting {
+  color: #2d3748;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.logout-btn {
+  background: linear-gradient(135deg, #e30613 0%, #b70510 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 10px rgba(227, 6, 19, 0.2);
+}
+
+.logout-btn:hover {
+  background: linear-gradient(135deg, #b70510 0%, #8a040c 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(227, 6, 19, 0.3);
+}
+
+.logout-btn:active {
+  transform: translateY(0);
+}
+
+.logout-btn i {
+  font-size: 0.8rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .logout-container {
+    gap: 10px;
+  }
+  
+  .user-greeting {
+    font-size: 0.8rem;
+  }
+  
+  .logout-btn {
+    padding: 8px 16px;
+    font-size: 0.8rem;
+  }
+  
+  .logout-btn span {
+    display: none;
+  }
+  
+  .logout-btn i {
+    font-size: 1rem;
+    margin: 0;
+  }
+}
